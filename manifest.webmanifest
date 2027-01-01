@@ -1,0 +1,19 @@
+{
+  "name": "Taxi Lafda",
+  "short_name": "Taxi Lafda",
+  "description": "Pune's Auto Rickshaw vs Bike Taxi passenger war.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "theme_color": "#F6C31B",
+  "background_color": "#231F18",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%23F6C31B'/%3E%3Cpath d='M106 340V220q0-70 90-70h120q60 0 90 90l26 46v54z' fill='%23231F18'/%3E%3Cpath d='M196 180h90l34 66H196z' fill='%23F6C31B'/%3E%3Ccircle cx='168' cy='346' r='40' fill='%23231F18' stroke='%23FFF' stroke-width='14'/%3E%3Ccircle cx='370' cy='346' r='40' fill='%23231F18' stroke='%23FFF' stroke-width='14'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
